@@ -1,0 +1,7 @@
+post_install() {
+  systemctl enable manjaro-tweaks
+}
+
+post_remove() {
+  systemctl disable manjaro-tweaks
+}
